@@ -36,7 +36,7 @@ class BaseConfig:
         config = None
         # print(self.config_path)
         try:
-            with open(self.config_path) as f:
+            with open(self.config_path, encoding="utf-8") as f:
                 config = json.load(f)
             logger.info(f"配置文件 '{self.config_name}'加载成功",)
         except FileNotFoundError:
